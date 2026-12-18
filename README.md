@@ -8,7 +8,7 @@ Dream Maker (DM).
 
 A recreation of Pong in a single DreamMaker file. One paddle is yours and the other is run by the computer; the game tracks a running hit count and the best score anyone has managed, saving both to disk between sessions so a record survives the server closing. It refuses to start a second match while one is already in progress.
 
-The smallest complete game in the archive — one source file and one icon.
+The entire game is one source file and one icon.
 
 | | |
 |---|---|
